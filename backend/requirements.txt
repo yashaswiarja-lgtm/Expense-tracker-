@@ -1,0 +1,21 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+sqlalchemy>=2.0.30
+asyncpg>=0.29.0
+alembic>=1.13.0
+geoalchemy2>=0.15.0
+shapely>=2.0.4
+python-dateutil>=2.9.0.post0
+orjson>=3.10.0
+httpx>=0.27.0
+
+# Optional NLP (install ONLY if you want spaCy/transformers; can be heavy)
+# spacy is used for merchant extraction patterns
+spacy>=3.7.4
+# transformers>=4.42.0
+# torch>=2.3.0
+
+# Optional: transaction categorization ML (LogisticRegression)
+scikit-learn>=1.5.0
